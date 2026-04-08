@@ -1,0 +1,31 @@
+{
+  "name": "vallam-kali-browser-game",
+  "version": "1.0.0",
+  "description": "An exciting HTML5 Canvas browser game inspired by Kerala's legendary Vallam Kali (Snake Boat Race)",
+  "author": "Razin Ahmed",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vite": "^5.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/razinahmed/vallam-kali-browser-game.git"
+  },
+  "keywords": [
+    "vallam-kali",
+    "snake-boat-race",
+    "kerala",
+    "html5-game",
+    "canvas",
+    "browser-game",
+    "nehru-trophy",
+    "chundan-vallam"
+  ]
+}
