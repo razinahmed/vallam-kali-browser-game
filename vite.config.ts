@@ -2,7 +2,7 @@ import { defineConfig } from 'vite';
 import { resolve } from 'path';
 
 export default defineConfig({
-  root: 'public',
+  root: './',
   base: './',
   resolve: {
     alias: {
@@ -10,14 +10,14 @@ export default defineConfig({
     },
   },
   build: {
-    outDir: '../dist',
+    outDir: 'dist',
     emptyOutDir: true,
     rollupOptions: {
-      input: resolve(__dirname, 'public/index.html'),
+      input: resolve(__dirname, 'index.html'),
     },
   },
   server: {
-    port: 5173,
+    port: 3005,
     open: true,
   },
 });

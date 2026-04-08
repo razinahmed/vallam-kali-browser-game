@@ -18,3 +18,11 @@ window.addEventListener('resize', () => {
 });
 
 game.start();
+
+// Hide loading screen
+const loading = document.getElementById('loading');
+if (loading) {
+  setTimeout(() => {
+    loading.classList.add('hidden');
+  }, 1000);
+}
